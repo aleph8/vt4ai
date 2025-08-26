@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vt4ai"
-version = "0.1.0"
+version = "0.1.1"
 description = "This library is a wrapper of vt api in order to use it on AI applications"
 authors = [
     { name="Alejandro García Peláez" }
@@ -32,3 +32,10 @@ mcp = [
 
 [project.urls]
 Homepage = "https://github.com/aleph8/vt4ai"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["vt4ai*"]
+
+[tool.setuptools.package-data]
+"vt4ai.templates" = ["**/*.json"]
